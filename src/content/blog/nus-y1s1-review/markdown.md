@@ -165,7 +165,7 @@ In my opinion, the main reason to attend lectures is to earn participation marks
 **Enjoyability**: 0/10  
 **Difficulty**: 0/10
 
-**Expected Grade**: B  
+**Expected Grade**: B-  
 **Actual Grade**:
 
 ### Assessment
@@ -176,9 +176,9 @@ In my opinion, the main reason to attend lectures is to earn participation marks
 | Group Debate | 20% | 15.63 | 0/15/16/17/17 | 17 | 20 | 17% |
 | Group Product Pitch | 30% | 15.85 | 0/15/16/17/17 | 16 | 20 | 24% |
 | Individual Report | 20% | 16.18 | 0/16/16/17/17 | 14 | 20 | 14% |
-| Final Exam | 30% | ? | ? | ? | 30 | ? |
+| Final Exam | 30% | 21.95 | 3/21/22/24/29 | 14 | 30 | 14% |
 
-**Total**: ?
+**Total**: 77%
 
 ### Comment
 
