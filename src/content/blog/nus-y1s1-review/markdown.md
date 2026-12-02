@@ -14,7 +14,7 @@ date: 2026-11-05
 **Enjoyability**: 8/10  
 **Difficulty**: 2/10
 
-**Expected Grade**: A 
+**Expected Grade**: A <br>
 **Actual Grade**:
 
 ### Assessment
