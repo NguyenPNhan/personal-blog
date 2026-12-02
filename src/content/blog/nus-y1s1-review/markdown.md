@@ -14,7 +14,7 @@ date: 2026-11-05
 **Enjoyability**: 8/10  
 **Difficulty**: 2/10
 
-**Expected Grade**: A+  
+**Expected Grade**: A 
 **Actual Grade**:
 
 ### Assessment
@@ -32,7 +32,9 @@ date: 2026-11-05
 | Reading Assessment 2 | 8% | 43.73 | 9/36/45/51/72 | 42 | 72 | 0% |
 | Practical Assessment 2 | 8% | 46.77 | 0/25/46/68/100 | 96 | 100 | 7.68% |
 | Midterm | 20% | 55 | 0/44.25/54.5/65/96 | 66 | 100 | 13.2% |
-| Final | 30% | ? | ? | ? | 100 | ? |
+| Final | 30% | 65.2 | 16/54.5/65.5/77/100 | 76 | 100 | 22.8% |
+
+**Total**: 83.72%
 
 *Best 3 of 4 for RA/PA*
 
@@ -73,9 +75,9 @@ As for the paper-based tests, I would recommend preparing a few days in advance 
 | Assignment 1 | 7% | 18.7 | 0/18/20/21/21 | 20.5 | 21 | 6.833% |
 | Assignment 2 | 7% | 19.66 | 0/20/21/21/21 | 21 | 21 | 7% |
 | Midterm | 25% | 31.54 | 6.5/23.5/31.5/40/50 | 48 | 50 | 24% |
-| Final | 50% | ? | ? | ? | ? | ? |
+| Final | 50% | ? | ? | 93 | 100 | 46.5% |
 
-**Total**: ?
+**Total**: 93.833%
 
 ### Comment
 
