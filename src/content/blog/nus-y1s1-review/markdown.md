@@ -22,7 +22,8 @@ date: 2026-11-05
 | Component | Weight | Mean | Quartiles | SmuggingSpon | Max | Score |
 | -------- | ------- | ---- | --------- | ------------ | --- | ----- |
 | Source Academy XP | 5% | ? | ? | ? | ? | 5% |
-| Studio | 5% | ? | ? | ? | ? | 5% |
+| Studio Attendance | 3% | ? | ? | ? | ? | 3% |
+| Studio Effort | 2% | ? | ? | ? | ? | 1.69% |
 | Reflection Attendance | 5% | ? | ? | ? | ? | 4% |
 | Check-in | 3% | ? | ? | ? | ? | 3% |
 | Mastery Check 1 | 4% | 29.95 | 0/30/30/30/30 | 30 | 30 | 4% |
@@ -36,7 +37,7 @@ date: 2026-11-05
 
 *Best 3 of 4 for RA/PA*
 
-**Total**: 84.32%
+**Total**: 84.01%
 
 ### Comment
 
